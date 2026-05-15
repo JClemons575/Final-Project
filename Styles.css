@@ -1,0 +1,26 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  background: #eee;
+}
+
+header {
+    bacground: green;
+    color: white;
+    padding: 10px;
+}
+nav {
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+section {
+    background: white;
+    margin: 10px;
+    padding: 10px;
+}
+.product{
+    border: 1px solid #888;
+    padding: 10px;
+    margin-top: 10px;
+}
